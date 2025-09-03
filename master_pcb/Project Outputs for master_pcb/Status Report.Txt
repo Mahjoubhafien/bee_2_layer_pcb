@@ -1,0 +1,38 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [master_pcb.PrjPcb]
+   Generated File[master_pcb.GTO]
+   Generated File[master_pcb.GTP]
+   Generated File[master_pcb.GTS]
+   Generated File[master_pcb.GTL]
+   Generated File[master_pcb.GBL]
+   Generated File[master_pcb.GBS]
+   Generated File[master_pcb.GBP]
+   Generated File[master_pcb.GBO]
+   Generated File[master_pcb.GM1]
+   Generated File[master_pcb.GM2]
+   Generated File[master_pcb.GM3]
+   Generated File[master_pcb.GM4]
+   Generated File[master_pcb.GM5]
+   Generated File[master_pcb.GM11]
+   Generated File[master_pcb.GM12]
+   Generated File[master_pcb.GM13]
+   Generated File[master_pcb.GM14]
+   Generated File[master_pcb.GM15]
+   Generated File[master_pcb.GM16]
+   Generated File[master_pcb.GM17]
+   Generated File[master_pcb.GM18]
+   Generated File[master_pcb.GKO]
+   Generated File[master_pcb.GPT]
+   Generated File[master_pcb.GPB]
+   Generated File[master_pcb.1]
+   Generated File[master_pcb.GML]
+   Generated File[master_pcb.RUL]
+   Generated File[master_pcb.EXTREP]
+   Generated File[master_pcb.REP]
+
+
+Files Generated   : 29
+Documents Printed : 0
+
+Finished Output Generation At 16:29:13 On 01/07/2025

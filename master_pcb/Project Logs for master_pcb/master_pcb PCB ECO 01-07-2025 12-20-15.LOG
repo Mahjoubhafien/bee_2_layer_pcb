@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=GND Pin=J2-7
+Added Pin To Net: NetName=GND Pin=J4-4
+Added Pin To Net: NetName=GND Pin=U1-J3_1
+Change Net Name : Old Net Name=GND New Net Name=ESP_GND

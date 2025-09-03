@@ -1,0 +1,36 @@
+Change Component Footprint: Designator=J6 Old Footprint=1731734 New Footprint=PHOENIX_MKDSN2,5/3-5.08
+Change Component Footprint: Designator=J7 Old Footprint=1731734 New Footprint=PHOENIX_MKDSN2,5/3-5.08
+Change Component Footprint: Designator=J8 Old Footprint=1731734 New Footprint=PHOENIX_MKDSN2,5/3-5.08
+Change Component Comment : Designator=J6 Old Comment=1731734 New Comment=MKDSN2,5/3-5.08
+Change Component Comment : Designator=J7 Old Comment=1731734 New Comment=MKDSN2,5/3-5.08
+Change Component Comment : Designator=J8 Old Comment=1731734 New Comment=MKDSN2,5/3-5.08
+Change component parameters: Designator = "J6" ("J6"); Footprint = "1731734"; UniqueID = "\YZWWVORW" ("\YZWWVORW")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Not in stock"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MKDSN2,5/3-5.08/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "MKDSN2,5/3-5.08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MKDSN2,5/3-5.08/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J7" ("J7"); Footprint = "1731734"; UniqueID = "\WICKGFMX" ("\WICKGFMX")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Not in stock"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MKDSN2,5/3-5.08/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "MKDSN2,5/3-5.08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MKDSN2,5/3-5.08/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J8" ("J8"); Footprint = "1731734"; UniqueID = "\UTEHXZFT" ("\UTEHXZFT")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Not in stock"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/MKDSN2,5/3-5.08/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "MKDSN2,5/3-5.08"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/MKDSN2,5/3-5.08/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=main Member=Component J6 MKDSN2,5/3-5.08
+Added Member To Class: ClassName=main Member=Component J7 MKDSN2,5/3-5.08
+Added Member To Class: ClassName=main Member=Component J8 MKDSN2,5/3-5.08

@@ -1,0 +1,42 @@
+Removed Pin From Net: NetName=GND Pin=J6-1
+Removed Pin From Net: NetName=IO12 Pin=J6-2
+Removed Pin From Net: NetName=3.3v Pin=J6-3
+Removed Pin From Net: NetName=A- Pin=J7-1
+Removed Pin From Net: NetName=E- Pin=J7-2
+Removed Pin From Net: NetName=E+ Pin=J7-3
+Removed Pin From Net: NetName=B+ Pin=J8-1
+Removed Pin From Net: NetName=B- Pin=J8-2
+Removed Pin From Net: NetName=A+ Pin=J8-3
+Change Component Footprint: Designator=J6 Old Footprint=TE_282834-3 New Footprint=1731734
+Change Component Footprint: Designator=J7 Old Footprint=TE_282834-3 New Footprint=1731734
+Change Component Footprint: Designator=J8 Old Footprint=TE_282834-3 New Footprint=1731734
+Change Component Comment : Designator=J6 Old Comment=282834-3 New Comment=1731734
+Change Component Comment : Designator=J7 Old Comment=282834-3 New Comment=1731734
+Change Component Comment : Designator=J8 Old Comment=282834-3 New Comment=1731734
+Change component parameters: Designator = "J6" ("J6"); Footprint = "TE_282834-3"; UniqueID = "\KATQILCV" ("\KATQILCV")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/1731734/phoenix-contact?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://www.phoenixcontact.net/product/1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "18mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "651-1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1731734?qs=5W%252BNKB25SvJ2jkw4aA1wOA%3D%3D"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J7" ("J7"); Footprint = "TE_282834-3"; UniqueID = "\EKYQSCMO" ("\EKYQSCMO")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/1731734/phoenix-contact?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://www.phoenixcontact.net/product/1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "18mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "651-1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1731734?qs=5W%252BNKB25SvJ2jkw4aA1wOA%3D%3D"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J8" ("J8"); Footprint = "TE_282834-3"; UniqueID = "\OKBZIVHC" ("\OKBZIVHC")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/1731734/phoenix-contact?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://www.phoenixcontact.net/product/1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "18mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "651-1731734"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1731734?qs=5W%252BNKB25SvJ2jkw4aA1wOA%3D%3D"; VariantName = "[No Variations]"

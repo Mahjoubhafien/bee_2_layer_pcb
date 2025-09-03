@@ -1,0 +1,14 @@
+Change Component Description : Designator=J6 Old Description=Conn, Term Blk, PCB, Wire Receptacle, 3, 2.54mm, 30-16AWG, Green, 10A,150V, M1.6 New Description=Conn, Term Blk, PCB, Wire Receptacle, 3, 2.54mm, 30-16AWG, Green, 10A,150V, M1.6 | TE Connectivity 282834-3
+Change Component Description : Designator=J7 Old Description=Conn, Term Blk, PCB, Wire Receptacle, 3, 2.54mm, 30-16AWG, Green, 10A,150V, M1.6 New Description=Conn, Term Blk, PCB, Wire Receptacle, 3, 2.54mm, 30-16AWG, Green, 10A,150V, M1.6 | TE Connectivity 282834-3
+Change Component Description : Designator=J8 Old Description=Conn, Term Blk, PCB, Wire Receptacle, 3, 2.54mm, 30-16AWG, Green, 10A,150V, M1.6 New Description=Conn, Term Blk, PCB, Wire Receptacle, 3, 2.54mm, 30-16AWG, Green, 10A,150V, M1.6 | TE Connectivity 282834-3
+Change Component Description : Designator=R1 Old Description=Res, 100R, 1%, 0.125W, 0805, Thick Film; Resistance:100Ohm; Resistance Tolerance:± 1%; Power Rating:125Mw; Resistor Case/Package:0805 [2012 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Voltage Rating:150Vrohs Compliant: Yes New Description=Res, 100R, 1%, 0.125W, 0805, Thick Film; Resistance:100Ohm; Resistance Tolerance:± 1%; Power Rating:125Mw; Resistor Case/Package:0805 [2012 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Voltage Rating:150Vrohs Compliant: Yes |Ne
+Change Component Description : Designator=R2 Old Description=Res, 100R, 1%, 0.125W, 0805, Thick Film; Resistance:100Ohm; Resistance Tolerance:± 1%; Power Rating:125Mw; Resistor Case/Package:0805 [2012 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Voltage Rating:150Vrohs Compliant: Yes New Description=Res, 100R, 1%, 0.125W, 0805, Thick Film; Resistance:100Ohm; Resistance Tolerance:± 1%; Power Rating:125Mw; Resistor Case/Package:0805 [2012 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Voltage Rating:150Vrohs Compliant: Yes |Ne
+Change Component Description : Designator=VR1 Old Description=Trimmer,Cermet,Rest 10 Kilohms,PCB,25 Turns, Pwr-Rtg 0.5W New Description=Trimmer,Cermet,Rest 10 Kilohms,PCB,25 Turns, Pwr-Rtg 0.5W | Bourns 3296W-1-103
+Added Pin To Net: NetName=3.3v Pin=J3-1
+Added Pin To Net: NetName=GND Pin=J3-4
+Added Pin To Net: NetName=IO21 Pin=J3-3
+Added Pin To Net: NetName=IO21 Pin=U1-J3_7
+Added Net: Name=IO21
+Added Pin To Net: NetName=IO22 Pin=J3-2
+Added Pin To Net: NetName=IO22 Pin=U1-J3_6
+Added Net: Name=IO22
